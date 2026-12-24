@@ -8,4 +8,4 @@ category: postdoc
 
 Statistical models that relate measured air pollutant concentrations to traffic and land use, used to estimate concentrations between monitoring sites.
 
-**Tools:** Python (pandas, geopandas, scikit-learn) and QGIS.
+**Tools:** Python (pandas, geopandas, scikit-learn) and ArcGIS.
