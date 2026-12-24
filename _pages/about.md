@@ -1,67 +1,41 @@
 ---
 layout: about
-title: About
-permalink: /
-subtitle: Environmental Scientist | Air Quality & Climate Research | Policy Translation
-
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
   address: >
     <p>Toronto, Ontario, Canada</p>
-    <p>Permanent Resident of Canada</p>
+title: About
+permalink: /
+subtitle: Research Scientist | Air Quality, Aerosols & Climate
+
 
 news: false
 selected_papers: true
 social: true
 ---
 
-## Welcome
+I am an environmental scientist studying air pollution, atmospheric aerosols and their effects on climate. My work combines field measurements, laboratory experiments, data analysis and atmospheric modelling.
 
-I'm an environmental scientist with 7+ years of experience designing and conducting field campaigns on urban air quality, atmospheric emissions, and aerosol-climate interactions. I synthesize complex, multi-source data into clear, policy-relevant insights for government partners, academic collaborators, and diverse audiences.
+## Current position
 
-## Current Position
+**Research Scientist** (Postdoctoral Research Program), Air Quality Modelling Research Section, Environment and Climate Change Canada (2026 – present)
 
-**Postdoctoral Fellow** at the Southern Ontario Centre for Atmospheric Aerosol Research (SOCAAR), University of Toronto, working on tailpipe and non-tailpipe traffic emissions research.
+## Research themes
 
-## Core Expertise
+- **Urban air quality:** traffic exhaust and non-exhaust emissions, field campaigns, land use regression
+- **Aerosols and climate:** water uptake (hygroscopicity) and cloud-forming potential of particles
+- **Atmospheric modelling:** air quality and aerosol modelling
 
-**Air Quality & Emissions Research**
-- Urban air quality monitoring and characterization
-- Tailpipe and non-tailpipe traffic emission sources
-- Particulate matter composition and source apportionment
-- Mobile and fixed-site monitoring campaigns
+## Experience
 
-**Atmospheric Science & Instrumentation**
-- Advanced aerosol instrumentation: SMPS, CCN counter, Aethalometer, ACSM
-- Laboratory techniques: QCM-D, aerosol humidification systems
-- Field campaign design and team coordination
-- Thermodynamic modeling (ISORROPIA II)
-
-**Data Analysis & Spatial Modeling**
-- Python-based data analysis (pandas, geopandas, matplotlib, scikit-learn)
-- Land Use Regression (LUR) and spatial interpolation
-- GIS analysis (QGIS) for exposure assessment
-- Statistical modeling and source apportionment
-
-**Policy & Science Communication**
-- Evidence synthesis and technical report writing
-- Briefing preparation for government decision-makers
-- International conference presentations
-- Communicating climate science to non-specialist audiences
+- **Postdoctoral Fellow**, Southern Ontario Centre for Atmospheric Aerosol Research (SOCAAR), University of Toronto (May 2024 – November 2025)
 
 ## Education
 
-**Ph.D. in Environmental Engineering**
-Indian Institute of Technology Madras, Chennai, India (2018–2025)
+- **Ph.D. in Environmental Engineering**, Indian Institute of Technology Madras (2018 – 2025)
+- **M.Sc. in Physics**, National Institute of Technology Calicut (2015 – 2017)
+- **B.Sc. in Physics**, Mahatma Gandhi University (2012 – 2015)
 
-**Master of Science in Physics**
-National Institute of Technology Calicut, India (2015–2017)
-
-**Bachelor of Science in Physics**
-Mahatma Gandhi University, Kottayam, India (2012–2015)
-
----
-
-**Contact:** christijose333@gmail.com | [LinkedIn](https://www.linkedin.com/in/christi-jose) | [ORCID](https://orcid.org/0009-0001-3325-7975)
+*The views on this website are my own and do not represent those of my employer.*
