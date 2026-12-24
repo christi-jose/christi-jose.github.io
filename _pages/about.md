@@ -35,7 +35,7 @@ I am an environmental scientist studying air pollution, atmospheric aerosols and
 
 ## Education
 
-- **Ph.D. in Environmental Engineering**, Indian Institute of Technology Madras (2018 – 2025)
+- **Ph.D. in Environmental Engineering**, Indian Institute of Technology Madras (2018 – 2024)
 - **M.Sc. in Physics**, National Institute of Technology Calicut (2015 – 2017)
 - **B.Sc. in Physics**, Mahatma Gandhi University (2012 – 2015)
 
